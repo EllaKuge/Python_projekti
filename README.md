@@ -50,7 +50,9 @@ Käytin seuraavia teknologioita: `html`, `css`, ...
 
 ## Suunnittelu
 Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän vuokaavio sovelluksen toiminnasta.
+## Vuokaavio
 
+![Vuokaavio](Treenipaivakirja_vuokaavio.drawio.png)
 ## Tila  
 [Projektin nimi] on vielä työn alla. `Versio 2` julkaistaan pian.
 
