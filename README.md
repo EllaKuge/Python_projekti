@@ -5,7 +5,7 @@ Projektin nimi on Treenipäiväkirja ja projektiin on osallistunut Ella Kugler j
 Pääset sivustolleni osoitteessa [google.com](https://google.com)
 
 ## Työmäärän jakautuminen  
-Työ jaettiin ideoimalla sovellus, jonka ideoinnista vastasi Lea. Ella aloitti Githubiin ja VSC tutustumisen, ja aloitti tämän pohjan kirjoittamisen. Koodi kirjoitettiin yhteistuumin tekoälyn sparraamanan.  
+Työ jaettiin ideoimalla sovellus, jonka ideoinnista vastasi Lea. Ella aloitti Githubiin ja VSC tutustumisen, ja aloitti tämän pohjan kirjoittamisen. Koodi kirjoitettiin yhteistuumin tekoälyn sparraamana.  
 
 ## Sisällysluettelo:
 
