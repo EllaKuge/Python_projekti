@@ -3,9 +3,10 @@ Projektin nimi on Treenipäiväkirja ja projektiin on osallistunut Ella Kugler j
 
 ## Demo-linkki:  
 Pääset sivustolleni osoitteessa [google.com](https://google.com)
+Jos tehdään video, niin linkki siihen varmaan tähän kohtaan?
 
 ## Työmäärän jakautuminen  
-Työ jaettiin ideoimalla sovellus, jonka ideoinnista vastasi Lea. Ella aloitti Githubiin ja VSC tutustumisen, ja aloitti tämän pohjan kirjoittamisen. Koodi kirjoitettiin yhteistuumin tekoälyn sparraamana.  
+Työ jaettiin ideoimalla sovellus, jonka ideoinnista vastasi Lea. Ella aloitti Githubiin ja VSC tutustumisen, ja aloitti README-tiedoston kirjoittamisen. Koodi kirjoitettiin yhteistuumin ja tekoälyn sparraamana. Testattiin yhdessä sovelluksen toimivuus.
 
 ## Sisällysluettelo:
 
@@ -32,21 +33,26 @@ Treeni tallennettu!
 
 Ominaisuudet ja niissä käytetyt kurssin asiat:
 
-Valikko pyörii, kunnes käyttäjä valitsee 0: while, if/elif, break
-Lisää treeni: kysyy lajin ja keston ja lisää ne listaan. Jos kesto ei ole numero, ohjelma antaa virheilmoituksen eikä kaadu: input, int(), try/except
-Näytä treenit: tulostaa kaikki treenit siistinä listana: for, f-merkkijonot
-Yhteenveto: näyttää treenien määrän, kokonaisminuutit, keskiarvon ja pisimmän treenin: laskurit, sum(), len(), max()
-Tallennus: treenit tallentuvat CSV-tiedostoon, josta ne luetaan ohjelman käynnistyessä, joten tiedot säilyvät: tiedostojen lukeminen ja kirjoittaminen
+Valikko pyörii, kunnes käyttäjä valitsee 0: while, if/elif, break.
+Lisää treeni: kysyy lajin ja keston ja lisää ne listaan. Jos kesto ei ole numero, ohjelma antaa virheilmoituksen eikä kaadu: input, int(), try/except.
+Näytä treenit: tulostaa kaikki treenit siistinä listana: for, f-merkkijonot.
+Yhteenveto: näyttää treenien määrän, kokonaisminuutit, keskiarvon ja pisimmän treenin: laskurit, sum(), len(), max().
+Tallennus: treenit tallentuvat CSV-tiedostoon, josta ne luetaan ohjelman käynnistyessä, joten tiedot säilyvät: tiedostojen lukeminen ja kirjoittaminen.
 
 ## Kuvakaappaukset  
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksesta  
-`![Kirjoitus](https://unsplash.com/photos/VBPzRgd7gfc)`
+Testattiin sovelluksen toimivuus syöttämällä lajeja ja niiden kestoa minuutteina. Toimivuutta testattiin useampana kertana, ja jokainen syöttö tallentuu CSV-tiedostoon. Siksi jokaista syöttöä ei kuvakaappauksessa näy, ja täten kesto ei täsmää kuvakaappauksessa näkyvillä syötöillä.
 
-Kuva: [Kelly Sikkema](https://unsplash.com/@kellysikkema)
+Kuvakaappaus toimivasta sovelluksesta
+![Kuva](Sovellustestaus.png)
 
 ## Teknologiat  
 Kuvaile, mitä teknologioita käytettiin ja mikä rooli niillä oli projektissa.  
 Käytin seuraavia teknologioita: `html`, `css`, ...
+## Käytetyt teknologiat
+
+Sovellus on toteutettu Python-ohjelmointikielellä. Treenitiedot tallennetaan pysyvästi CSV-tiedostoon (`treenit.csv`), jota luetaan ja kirjoitetaan Pythonin `csv`-moduulilla. Tiedoston olemassaolo tarkistetaan `os`-moduulilla. Ohjelmaa käytetään komentoriviltä, ja sen käyttöliittymä on tekstipohjainen. Ohjelman rakenne ja toimintalogiikka suunniteltiin vuokaaviolla ennen koodausta. Projektin versionhallinnassa ja julkaisussa käytettiin Gitiä ja GitHubia.
+
+Ohjelmassa käytettiin funktioita, `while`-silmukkaa valikon toistamiseen sekä `if / elif / else` -ehtolauseita valintojen käsittelyyn ja virheenkäsittelyyn. Treenitiedot säilytetään listoissa ja sanakirjoissa, ja käyttäjän syötteet luetaan `input()`-funktiolla.
 
 ## Suunnittelu
 Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän vuokaavio sovelluksen toiminnasta.
@@ -60,7 +66,9 @@ Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän
 Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse myös, jos käytit ChatGPT:tä tai muita tekoälytyökaluja ja miten ne auttoivat sinua.
 - [John Doe](johndoe.com)  
 - [Beginners guide to BEM](link-goes-here.com)
-Claudea hyödynnettiin koodin virheiden löytämisessä sekä ideoinnissa.
+- Ella Kugler
+- Lea Salonen
+- Claudea hyödynnettiin koodin virheiden löytämisessä sekä ideoinnissa.
 
 ## Lisenssi  
 Valitse projektiisi sopiva lisenssi tämän [ohjeen](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository) avulla.
