@@ -64,17 +64,18 @@ Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän
 ## Vuokaavio
 
 ![Vuokaavio](Treenipaivakirja_vuokaavio.drawio.png)
+
 ## Tila  
 [Projektin nimi] on vielä työn alla. `Versio 2` julkaistaan pian.
 
 ## Lähteet ja tekijät  
 Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse myös, jos käytit ChatGPT:tä tai muita tekoälytyökaluja ja miten ne auttoivat sinua.
-- [John Doe](johndoe.com)  
-- [Beginners guide to BEM](link-goes-here.com)
+
 - Ella Kugler
 - Lea Salonen
 - Claudea hyödynnettiin koodin virheiden löytämisessä sekä ideoinnissa.
-- [Python return Keyword] (https://www.w3schools.com/python/ref_keyword_return.asp)
+- Mooc-kurssin sisältö
+- [Python Functions](https://www.w3schools.com/python/python_functions.asp) Lähde Mooc-osan 6 tueksi, jotta osattiin eriyttää ohjelman toiminnallisuutta pienempiin palasiin.
 
 ## Lisenssi  
 Valitse projektiisi sopiva lisenssi tämän [ohjeen](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository) avulla.
