@@ -31,7 +31,6 @@ Laji: juoksu
 Kesto minuutteina: 45  
 Treeni tallennettu!  
 
-
 Ominaisuudet ja niissä käytetyt kurssin asiat:
 
 Valikko pyörii, kunnes käyttäjä valitsee 0: while, if/elif, break.
