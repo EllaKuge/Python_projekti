@@ -23,19 +23,12 @@ Työ jaettiin ideoimalla sovellus, jonka ideoinnista vastasi Lea. Ella aloitti G
 Treenipäiväkirja on sovellus, jolla kirjataan treenejä ja katsotaan yhteenvetoa:
 
 1 - Lisää treeni
-
 2 - Näytä treenit
-
 3 - Yhteenveto
-
 0 - Lopeta
-
 Valinta: 1
-
 Laji: juoksu
-
 Kesto minuutteina: 45
-
 Treeni tallennettu!
 
 
