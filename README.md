@@ -78,4 +78,4 @@ Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse my
 - [Python Functions](https://www.w3schools.com/python/python_functions.asp) Lähde Mooc-osan 6 tueksi, jotta osattiin eriyttää ohjelman toiminnallisuutta pienempiin palasiin.
 
 ## Lisenssi  
-MIT-lisenssi © [Ella Kugler](https://github.com/EllaKuge) ja [Lea Salonen](https://github.com/lea_marikki)
+MIT-lisenssi © [Ella Kugler](https://github.com/EllaKuge) ja [Lea Salonen](https://github.com/Lea-marikki)
