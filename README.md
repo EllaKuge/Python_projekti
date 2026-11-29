@@ -43,9 +43,13 @@ Tallennus: treenit tallentuvat CSV-tiedostoon, josta ne luetaan ohjelman käynni
 Testattiin sovelluksen toimivuus syöttämällä lajeja ja niiden kestoa minuutteina. Toimivuutta testattiin useampana kertana, ja jokainen syöttö tallentuu CSV-tiedostoon. Siksi jokaista syöttöä ei kuvakaappauksessa näy, ja täten kesto ei täsmää kuvakaappauksessa näkyvillä syötöillä.
 
 Kuvakaappaus toimivasta sovelluksesta.
+
 ![Kuva](Sovellustestaus.png)
+
 Kuvakaappaus CSV-tiedostosta, jossa näkyy kaikki tallenetut syötöt.
+
 ![Kuva](Csvkuvakaappaus.png)
+
 ## Teknologiat  
 Kuvaile, mitä teknologioita käytettiin ja mikä rooli niillä oli projektissa.  
 Käytin seuraavia teknologioita: `html`, `css`, ...
@@ -70,6 +74,7 @@ Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse my
 - Ella Kugler
 - Lea Salonen
 - Claudea hyödynnettiin koodin virheiden löytämisessä sekä ideoinnissa.
+- [Python return Keyword] (https://www.w3schools.com/python/ref_keyword_return.asp)
 
 ## Lisenssi  
 Valitse projektiisi sopiva lisenssi tämän [ohjeen](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository) avulla.
