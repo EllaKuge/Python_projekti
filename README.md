@@ -43,10 +43,13 @@ Tallennus: treenit tallentuvat CSV-tiedostoon, josta ne luetaan ohjelman käynni
 Testattiin sovelluksen toimivuus syöttämällä lajeja ja niiden kestoa minuutteina. Toimivuutta testattiin useampana kertana, ja jokainen syöttö tallentuu CSV-tiedostoon. Siksi jokaista syöttöä ei kuvakaappauksessa näy, ja täten kesto ei täsmää kuvakaappauksessa näkyvillä syötöillä.
 
 Kuvakaappaus toimivasta sovelluksesta.
+
 ![Kuva](Sovellustestaus.png)
 
 Kuvakaappaus CSV-tiedostosta, jossa näkyy kaikki tallenetut syötöt.
+
 ![Kuva](Csvkuvakaappaus.png)
+
 ## Teknologiat  
 Kuvaile, mitä teknologioita käytettiin ja mikä rooli niillä oli projektissa.  
 Käytin seuraavia teknologioita: `html`, `css`, ...
