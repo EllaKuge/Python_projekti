@@ -78,6 +78,4 @@ Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse my
 - [Python Functions](https://www.w3schools.com/python/python_functions.asp) Lähde Mooc-osan 6 tueksi, jotta osattiin eriyttää ohjelman toiminnallisuutta pienempiin palasiin.
 
 ## Lisenssi  
-Valitse projektiisi sopiva lisenssi tämän [ohjeen](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository) avulla.
-
-Esimerkki: MIT-lisenssi © [tekijä](author.com)
+MIT-lisenssi © [Ella Kugler](https://github.com/EllaKuge) ja [Lea Salonen](https://github.com/lea_marikki)
