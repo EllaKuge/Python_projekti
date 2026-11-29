@@ -44,6 +44,7 @@ Testattiin sovelluksen toimivuus syöttämällä lajeja ja niiden kestoa minuutt
 
 Kuvakaappaus toimivasta sovelluksesta.
 ![Kuva](Sovellustestaus.png)
+
 Kuvakaappaus CSV-tiedostosta, jossa näkyy kaikki tallenetut syötöt.
 ![Kuva](Csvkuvakaappaus.png)
 ## Teknologiat  
