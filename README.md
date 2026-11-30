@@ -1,23 +1,11 @@
 # Treenipäiväkirja/Python projekti
-Projektin nimi on Treenipäiväkirja ja projektiin on osallistunut Ella Kugler ja Lea Salonen.
+Projektin nimi on Treenipäiväkirja. Sen on tehnyt Ella Kugler ja Lea Salonen.
 
 ## Demo-linkki:  
-Pääset sivustolleni osoitteessa [google.com](https://google.com)
 Jos tehdään video, niin linkki siihen varmaan tähän kohtaan?
 
 ## Työmäärän jakautuminen  
 Työ jaettiin ideoimalla sovellus, jonka ideoinnista vastasi Lea. Ella aloitti Githubiin ja VSC tutustumisen, ja aloitti README-tiedoston kirjoittamisen. Koodi kirjoitettiin yhteistuumin ja tekoälyn sparraamana. Testattiin yhdessä sovelluksen toimivuus.
-
-## Sisällysluettelo:
-
-- [Tietoa sovelluksesta](#tietoa-sovelluksesta)  
-- [Kuvakaappaukset](#kuvakaappaukset)  
-- [Teknologiat](#teknologiat)  
-- [Asennus](#asennus)  
-- [Suunnitelma / Vuokaavio](#suunnittelu)  
-- [Tila](#tila)  
-- [Lähteet ja tekijät](#lähteet-ja-tekijät)  
-- [Lisenssi](#lisenssi)  
 
 ## Tietoa sovelluksesta  
 Treenipäiväkirja on sovellus, jolla kirjataan treenejä ja katsotaan yhteenvetoa:
@@ -39,6 +27,8 @@ Näytä treenit: tulostaa kaikki treenit siistinä listana: for, f-merkkijonot.
 Yhteenveto: näyttää treenien määrän, kokonaisminuutit, keskiarvon ja pisimmän treenin: laskurit, sum(), len(), max().
 Tallennus: treenit tallentuvat CSV-tiedostoon, josta ne luetaan ohjelman käynnistyessä, joten tiedot säilyvät: tiedostojen lukeminen ja kirjoittaminen.
 
+Ideana oli että tällaista voisi käyttää yksinkertaisena pohjana omien treenien kirjaamiseen ja sitten viedä vaikka tekoälylle analydsoitavaksi cvs. tiedoston treenimääristä ja jakaumasta.
+
 ## Kuvakaappaukset  
 Testattiin sovelluksen toimivuus syöttämällä lajeja ja niiden kestoa minuutteina. Toimivuutta testattiin useampana kertana, ja jokainen syöttö tallentuu CSV-tiedostoon. Siksi jokaista syöttöä ei kuvakaappauksessa näy, ja täten kesto ei täsmää kuvakaappauksessa näkyvillä syötöillä.
 
@@ -50,9 +40,6 @@ Kuvakaappaus CSV-tiedostosta, jossa näkyy kaikki tallenetut syötöt.
 
 ![Kuva](Csvkuvakaappaus.png)
 
-## Teknologiat  
-Kuvaile, mitä teknologioita käytettiin ja mikä rooli niillä oli projektissa.  
-Käytin seuraavia teknologioita: `html`, `css`, ...
 ## Käytetyt teknologiat
 
 Sovellus on toteutettu Python-ohjelmointikielellä. Treenitiedot tallennetaan pysyvästi CSV-tiedostoon (`treenit.csv`), jota luetaan ja kirjoitetaan Pythonin `csv`-moduulilla. Tiedoston olemassaolo tarkistetaan `os`-moduulilla. Ohjelmaa käytetään komentoriviltä, ja sen käyttöliittymä on tekstipohjainen. Ohjelman rakenne ja toimintalogiikka suunniteltiin vuokaaviolla ennen koodausta. Projektin versionhallinnassa ja julkaisussa käytettiin Gitiä ja GitHubia.
@@ -64,9 +51,6 @@ Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän
 ## Vuokaavio
 
 ![Vuokaavio](Treenipaivakirja_vuokaavio.drawio.png)
-
-## Tila  
-[Projektin nimi] on vielä työn alla. `Versio 2` julkaistaan pian.
 
 ## Lähteet ja tekijät  
 Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse myös, jos käytit ChatGPT:tä tai muita tekoälytyökaluja ja miten ne auttoivat sinua.
