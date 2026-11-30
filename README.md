@@ -47,7 +47,7 @@ Sovellus on toteutettu Python-ohjelmointikielellä. Treenitiedot tallennetaan py
 Ohjelmassa käytettiin funktioita, `while`-silmukkaa valikon toistamiseen sekä `if / elif / else` -ehtolauseita valintojen käsittelyyn ja virheenkäsittelyyn. Treenitiedot säilytetään listoissa ja sanakirjoissa, ja käyttäjän syötteet luetaan `input()`-funktiolla.
 
 ## Suunnittelu
-Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän vuokaavio sovelluksen toiminnasta.
+Mietimme, että halutaan tehdä joku melko yksinkertainen sovellus, johon syötetään sisältöä ja se kerää niitä. Clauden tekoälyn kanssa Lea kävi ideointia tämän pohjalta läpi ja todettiin, että treenipäiväkirjan tyylinen sovellus hyödyntäisi kurssin sisältöä hyvin, ilman että on liian hankala. Ellankin mielestä idea oli hyvä ja siitä siirryttiin vuokaavion tekemiseen (alla). 
 ## Vuokaavio
 
 ![Vuokaavio](Treenipaivakirja_vuokaavio.drawio.png)
